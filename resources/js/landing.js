@@ -1,6 +1,7 @@
 "use strict"
 
 import "./setup";
+import "./modules/contact/whatsapp";
 
 /**
  * Modales

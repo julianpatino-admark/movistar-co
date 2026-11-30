@@ -62,6 +62,9 @@
 	<div id="current-phone" class="d-none">{{$phone_formatted}}</div>
 	<div id="current-phone-link" class="d-none">{{$phone}}</div>
 </div>
+@if($floatingContact ?? true)
+    <x-whatsapp-float :source="$tsource ?? '0'" />
+@endif
 @section('footer-scripts')
 	
 @show

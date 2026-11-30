@@ -1,0 +1,69 @@
+// WhatsApp side tab: native Figma artwork, with DM Sans to match Movistar.
+.movil-redesign .whatsapp-float {
+    --whatsapp-expanded-width: 145px;
+    position: fixed;
+    z-index: 30;
+    right: env(safe-area-inset-right, 0px);
+    bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+    display: flex;
+    align-items: center;
+    width: 64px;
+    min-height: 48px;
+    overflow: hidden;
+    color: #fff;
+    text-decoration: none;
+    filter: drop-shadow(0 4px 9px #0002);
+    transition: width .32s cubic-bezier(.22, 1, .36, 1), filter .2s ease;
+    -webkit-tap-highlight-color: transparent;
+
+    &:focus-visible, &[data-expanded] {
+        width: var(--whatsapp-expanded-width);
+        .whatsapp-float__label { opacity: 1; transform: translateX(0); }
+    }
+    &:focus-visible { outline-offset: 3px; }
+    &:active { filter: brightness(.9) drop-shadow(0 2px 4px #0002); }
+
+    &__visual { position: relative; flex: none; pointer-events: none; }
+    &__visual--tablet { display: block; width: 145px; height: 35.2982px; }
+    &__visual--desktop { display: none; }
+    img { position: absolute; inset: 0 auto auto 0; display: block; width: auto; height: auto; max-width: none; }
+    &__bar { position: absolute; inset: 2.06% 0 2.98% 12.06%; background: #28a543; }
+    &__label {
+        position: absolute; top: 4.1px; left: 39.353px; display: block;
+        font-size: 14.573px; font-weight: 700; line-height: 13px; letter-spacing: 0; white-space: nowrap;
+        opacity: 0; transform: translateX(8px);
+        transition: opacity .18s ease, transform .32s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    @media (hover: hover) {
+        &:hover {
+            width: var(--whatsapp-expanded-width);
+            color: #fff;
+            filter: brightness(.94) drop-shadow(0 6px 12px #0003);
+            .whatsapp-float__label { opacity: 1; transform: translateX(0); }
+        }
+    }
+
+    @media (min-width: 480px) {
+        bottom: calc(32px + env(safe-area-inset-bottom, 0px));
+    }
+
+    @media (min-width: 1200px) {
+        --whatsapp-expanded-width: 199px;
+        min-height: 48.4438px;
+        &__visual--tablet { display: none; }
+        &__visual--desktop { display: block; width: 199px; height: 48.4438px; }
+        &__bar { inset: 1px 0 auto 24px; height: 46px; }
+        &__label { top: 7px; left: 54px; font-size: 20px; line-height: 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+        .whatsapp-float__label { transition: none; }
+    }
+}
+
+// Keep the active dialog as the only interactive layer.
+.modal-open .whatsapp-float { visibility: hidden; pointer-events: none; }
+
+@media print { .whatsapp-float { display: none !important; } }

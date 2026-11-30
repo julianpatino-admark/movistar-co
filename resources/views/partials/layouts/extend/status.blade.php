@@ -1,4 +1,4 @@
-@extends('partials.layouts.extend.master')
+@extends('partials.layouts.extend.master', ['floatingContact' => false])
 
 @section('page-header')
     @include('partials.id_version.movil.redesign.header', [

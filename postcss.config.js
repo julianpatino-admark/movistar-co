@@ -11,6 +11,7 @@ export default {
             defaultExtractor: content => content.match(/[\w-/:]+(?<!:)/g) || [],
             safelist: {
                 standard: [
+                    'modal-open',
                     /^lead-modal-brand(?:__|--)/,
                 ],
                 deep: [/^splide/],
