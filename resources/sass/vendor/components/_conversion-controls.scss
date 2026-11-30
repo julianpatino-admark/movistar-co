@@ -1,4 +1,13 @@
 // Foundations used by the current landing forms and offer cards.
+// Shared typography from Figma FORMULARIO/DSK (2847:63880).
+@mixin lead-form-heading {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: -.51px;
+    text-align: center;
+}
+
 .splide { display: flex; flex-direction: column; }
 .splide__pagination { align-items: center; justify-content: center; z-index: 0; }
 
@@ -28,18 +37,28 @@ label.error { padding: 0; margin-top: 0; min-height: 0; color: #f00; font-size: 
 .btn-form_loader { opacity: 0; }
 
 .form-simple {
+    font-family: 'DM Sans', Arial, sans-serif;
+    text-align: center;
+    .form-select, input.form-control {
+        font-family: inherit; font-size: 16px; font-weight: 400; line-height: 31px;
+        color: var(--movil-ink); letter-spacing: 0; text-align: center;
+    }
+    input[type=number] { appearance: textfield; &::-webkit-inner-spin-button, &::-webkit-outer-spin-button { appearance: none; margin: 0; } }
+    label.error { font-size: 10px; line-height: 12px; text-align: center; }
     input.form-control {
         height: 43px; margin-bottom: 10px; border: 0; border-radius: 9px;
-        &::placeholder { text-align: center; opacity: .5; color: #bdbcbc; }
+        &::placeholder { text-align: center; opacity: 1; color: #858585; }
         &.error { margin-bottom: 0; & + label { margin-bottom: 15px; } }
     }
-    select.form-select { border-radius: 9px; color: #bdbcbc; &.valid { color: #000; } }
-    &_description { margin: 0 auto 10px; color: #fff; font-size: 12px; line-height: 16px; text-align: center; }
+    select.form-select { padding-inline: 24px; border-radius: 9px; color: var(--movil-ink); text-align-last: center; &:invalid { color: #858585; } }
+    &_description { margin: 0 auto 10px; color: var(--movil-ink); font-size: 15px; font-weight: 400; line-height: 24px; letter-spacing: -.45px; text-align: center; white-space: normal; }
+    .btn-form { font-family: inherit; font-size: 22px; font-weight: 700; line-height: 24px; text-align: center; }
+    .btn-form_content { font-family: inherit; font-size: inherit; font-weight: inherit; line-height: inherit; }
     &_tyc {
         display: flex; flex-wrap: wrap; justify-content: center; align-items: center; margin-bottom: 15px;
         input[type='checkbox'] {
             display: flex; place-content: center; place-items: center; appearance: none;
-            width: 14px; height: 14px; margin-right: 5px; border: 1px solid var(--movil-blue); border-radius: 3px;
+            width: 15px; height: 15px; min-width: 15px; margin: 3px 0 0; border: 1px solid var(--movil-blue); border-radius: 3px;
             &::before {
                 display: block; content: ''; width: 50%; height: 50%; transform: scale(0);
                 transform-origin: bottom center; transition: 120ms transform ease-in-out;
@@ -48,10 +67,11 @@ label.error { padding: 0; margin-top: 0; min-height: 0; color: #f00; font-size: 
             &:checked { background: var(--movil-blue); &::before { transform: scale(1); } }
         }
         .text-xxs {
-            flex: 1; display: inline-flex; flex-direction: row; align-items: center;
-            width: 200px; gap: 2px;
-            input { width: 20px; }
-            span { font-size: 8px; line-height: 9px; }
+            flex: 0 1 292px; display: grid; grid-template-columns: 15px minmax(0, 1fr); align-items: start;
+            width: 100%; max-width: 292px; gap: 22px; margin-inline: auto;
+            font-family: inherit; font-size: 9px; font-weight: 400; line-height: 12px; letter-spacing: -.27px; text-align: left;
+            span { font-size: inherit; line-height: inherit; }
+            a { font-weight: 600; text-decoration: underline; }
         }
         label.error { flex-basis: 100%; }
     }

@@ -109,9 +109,3 @@
         &__content, &--tv .total-hero__content { transform: scale(.82); transform-origin: 0 0; }
     }
 }
-
-@media (min-width: 1200px) and (max-width: 1439px) {
-    .internet-movil-redesign .total-banner .movil-hero__form .form-simple_description {
-        white-space: normal; font-size: 13px; letter-spacing: -.4px;
-    }
-}

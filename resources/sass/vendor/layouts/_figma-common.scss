@@ -53,12 +53,7 @@
         .movil-advisor { &__inner { padding-top: 63px; } p { margin: 20px 0 25px; line-height: 43px; } .movil-button { min-height: 65px; } &__image { margin: 0; } }
         .movil-hero__form {
             .form-select { background-image: url('../../../img/internet-movil/redesign/form-arrow.svg'); background-size: 14.219px 14.219px; background-repeat: no-repeat; background-position: right 10px center; }
-            .form-select:invalid { color: #b6b7b7; }
-            .form-simple_description { white-space: nowrap; font-size: 15px; letter-spacing: -.65px; }
         }
-    }
-    @media (min-width: 1200px) and (max-width: 1439px) {
-        .movil-hero__form .form-simple_description { white-space: normal; font-size: 13px; letter-spacing: -.4px; }
     }
     @media (max-width: 359px) { .movil-header__inner { gap: 8px; padding-inline: 18px; } }
 }
