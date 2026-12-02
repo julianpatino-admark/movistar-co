@@ -1,5 +1,5 @@
 locals {
-  movistar_production_image = "us-central1-docker.pkg.dev/kn-co-cust-svc-movistar-prod/movistar-landing/app@sha256:26350ace814dea5a5a78de1f15c61ebed1e7376aeb601898b23ccb33e2511fb1"
+  movistar_production_image = "us-central1-docker.pkg.dev/kn-co-cust-svc-movistar-prod/movistar-landing/app@sha256:b955e6f76eda949dc6f4fc70b2c8889b4235b6c165eb66d25c4b05f119e7ada1"
 }
 
 resource "google_cloud_run_v2_service" "movistar_landing_east" {
