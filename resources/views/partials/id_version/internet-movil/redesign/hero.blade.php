@@ -45,10 +45,7 @@
                                         <span class="total-hero__divider" aria-hidden="true">@include('partials.id_version.internet-movil.redesign.asset', ['bannerAsset' => 'divider'.($promotion['tv'] ? '' : '-stream')])</span>
                                         <div class="total-hero__streaming">
                                             <div class="total-hero__logos">
-                                                @if($promotion['tv'])
-                                                    @include('partials.id_version.internet-movil.redesign.asset', ['bannerAsset' => 'hbo', 'bannerAssetAlt' => 'HBO'])
-                                                @endif
-                                                @include('partials.id_version.internet-movil.redesign.asset', ['bannerAsset' => 'paramount'.($promotion['tv'] ? '' : '-stream'), 'bannerAssetAlt' => 'Paramount+'])
+                                                @include('partials.id_version.internet-movil.redesign.asset', ['bannerAsset' => 'paramount-stream', 'bannerAssetAlt' => 'Paramount+'])
                                             </div>
                                             <p>por 12 meses</p>
                                         </div>

@@ -6,8 +6,8 @@
                     <h2 id="retention-title">¡No te vayas!</h2>
                     <p>Aprovecha la <strong>oferta especial</strong><br>que tenemos para ti.</p>
                     <picture class="lead-retention-promo__apps">
-                        <source media="(min-width: 800px)" srcset="{{ Vite::asset('resources/img/modals/redesign/retention-apps-desktop.svg') }}">
-                        <img src="{{ Vite::asset('resources/img/modals/redesign/retention-apps-mobile.svg') }}" alt="Paramount+ y HBO">
+                        <source media="(min-width: 800px)" srcset="{{ Vite::asset('resources/img/internet-movil/redesign/card-paramount-desktop.svg') }}">
+                        <img src="{{ Vite::asset('resources/img/internet-movil/redesign/card-paramount-mobile.svg') }}" alt="Paramount+">
                     </picture>
                     <p class="lead-retention-promo__terms">*Aplican términos y condiciones</p>
                 </div>

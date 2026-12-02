@@ -11,7 +11,8 @@ class LandingModalsTest extends TestCase
         foreach (['/', '/internet-movil', '/internet-hogar', '/movil'] as $path) {
             $response = $this->get($path.'?tsource=0')->assertOk()
                 ->assertSee('¡No te vayas!')
-                ->assertSee('Paramount+ y HBO')
+                ->assertSee('Paramount+')
+                ->assertDontSee('HBO')
                 ->assertSee('¿Deseas comprar uno de nuestros planes?');
             $document = new \DOMDocument();
             @$document->loadHTML($response->getContent());

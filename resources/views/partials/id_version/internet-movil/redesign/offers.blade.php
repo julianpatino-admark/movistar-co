@@ -25,7 +25,7 @@
             legalText: 'Tarifa de referencia estratos 1 al 6, Servicio prestado por UNE, Colombia Móvil o COLTEL. Aplica para clientes nuevos.',
             customBadgeLabel: '<b>20% DTO x 12 mes.</b> Exclusivo Online',
             services: [$mtIcon('deco', '<b>TV con 1 deco</b>incluido'), $mtIcon('tv', '<b>Movistar TV</b>App 74 canales')],
-            packages: [$mtIcon('paramount', 'x 12 meses', 'Paramount+'), $mtIcon('hbo', 'x 2 meses', 'HBO')],
+            packages: [$mtIcon('paramount-only', 'x 12 meses', 'Paramount+')],
         ),
         new OfferData(
             speed: 'Fibra 900 MEGAS', speedUnit: '', speedSubtitle: '+ Pospago ilimitado',

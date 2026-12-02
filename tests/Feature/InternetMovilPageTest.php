@@ -22,12 +22,15 @@ class InternetMovilPageTest extends TestCase
                 ->assertSee('Full Tigo')
                 ->assertSee('data-c2c="FIBRA 900 + TV + POSPAGO ILIMITADO : 149.900"', false)
                 ->assertSee('data-c2c="FIBRA 900 + POSPAGO ILIMITADO : 119.900"', false)
-                ->assertDontSee('offert-carrousel-bogota-fibra');
+                ->assertDontSee('offert-carrousel-bogota-fibra')
+                ->assertDontSee('HBO');
 
             $document = new \DOMDocument();
             @$document->loadHTML('<?xml encoding="UTF-8">'.$response->getContent());
             $xpath = new \DOMXPath($document);
             $this->assertSame(1, $xpath->query('//h1')->length);
+            $this->assertSame(2, $xpath->query('//*[contains(concat(" ", normalize-space(@class), " "), " packages ")]')->length);
+            $this->assertSame(0, $xpath->query('//*[contains(concat(" ", normalize-space(@class), " "), " packages__separator ")]')->length);
             $this->assertSame('Internet Hogar + Móvil', trim($xpath->evaluate('string(//nav[@class="movil-services"]//a[@aria-current="page"])')));
             $this->assertSame('/internet-movil?tsource=0&utm_campaign=fibra', $xpath->evaluate('string(//nav[@class="movil-services"]//a[@aria-current="page"]/@href)'));
         }

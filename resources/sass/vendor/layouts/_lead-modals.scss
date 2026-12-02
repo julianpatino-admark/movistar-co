@@ -68,7 +68,7 @@
         }
         .lead-retention-promo { position: relative; overflow: hidden; height: 250px; border-radius: 16px 16px 0 0; color: #fff; background: var(--movil-blue); }
         .lead-retention-promo__copy { position: relative; z-index: 1; padding: 20px 29px 0; h2 { margin: 0; color: #fff; font-size: 35px; font-weight: 800; line-height: 42px; letter-spacing: -2.3px; text-align: left; } > p { margin: 3px 0 0; color: #fff; font-size: 16px; font-weight: 500; line-height: 21px; letter-spacing: -.8546px; strong { color: var(--movil-yellow); font-weight: 800; } } }
-        .lead-retention-promo__apps { display: block; margin-top: 16px; img { display: block; width: auto; height: auto; max-width: none; } }
+        .lead-retention-promo__apps { display: flex; align-items: center; justify-content: center; width: fit-content; min-height: 41px; margin-top: 16px; padding: 10px 14px; border-radius: 8.542px; background: #fff; img { display: block; width: auto; height: auto; max-width: none; } }
         .lead-retention-promo__copy .lead-retention-promo__terms { position: absolute; top: 217px; left: 29px; margin: 0; font-size: 9px; line-height: 24.496px; letter-spacing: -.8447px; }
         .lead-retention-promo__curve { position: absolute; top: 25px; right: 0; img { display: block; width: auto; height: auto; max-width: none; } }
         .lead-retention-promo__bottom { display: none; }
@@ -99,7 +99,7 @@
             }
             .lead-retention-promo { height: auto; min-height: 400px; border-radius: 16px 0 0 16px; }
             .lead-retention-promo__copy { padding: 70px 38px 0; h2 { font-size: 40px; line-height: 48px; letter-spacing: -1.0718px; } > p { margin-top: 8px; font-size: 21.366px; line-height: 24.784px; } }
-            .lead-retention-promo__apps { margin-top: 26px; }
+            .lead-retention-promo__apps { min-height: 50.847px; margin-top: 26px; padding: 12px 18px; border-radius: 10.593px; }
             .lead-retention-promo__copy .lead-retention-promo__terms { position: static; margin-top: 4px; font-size: 10.593px; }
             .lead-retention-promo__curve { top: 5px; }
             .lead-retention-promo__bottom { position: absolute; bottom: 11.16px; left: 0; display: block; width: 136.885px; height: 164.826px; img { position: absolute; top: 50%; left: 50%; display: block; width: auto; height: auto; max-width: none; transform: translate(-50%, -50%) rotate(90deg) scaleX(-1); } }

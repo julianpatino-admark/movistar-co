@@ -138,6 +138,8 @@ COPY --from=php-app /app/artisan ./artisan
 COPY --from=php-app /app/composer.json ./composer.json
 COPY --from=php-app /app/composer.lock ./composer.lock
 
+# Keep only this release's assets, including when the PHP base is a previous app image.
+RUN rm -rf public/build
 COPY --from=frontend /app/public ./public
 
 RUN mkdir -p \
