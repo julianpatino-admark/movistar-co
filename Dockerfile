@@ -23,6 +23,7 @@ COPY packages/admark/anubis ./packages/admark/anubis
 COPY packages/admark/gocontact ./packages/admark/gocontact
 
 RUN mkdir -p -m 0700 /root/.ssh
+COPY .cloudbuild/ssh_config /root/.ssh/config
 
 RUN --mount=type=ssh \
     --mount=type=secret,id=known_hosts,target=/root/.ssh/known_hosts,required=true \
@@ -44,6 +45,7 @@ COPY package.json package-lock.json ./
 COPY vite.config.js postcss.config.js ./
 
 RUN mkdir -p -m 0700 /root/.ssh
+COPY .cloudbuild/ssh_config /root/.ssh/config
 
 RUN --mount=type=ssh \
     --mount=type=secret,id=known_hosts,target=/root/.ssh/known_hosts,required=true \
