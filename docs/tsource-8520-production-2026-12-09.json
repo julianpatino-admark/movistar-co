@@ -1,0 +1,105 @@
+{
+  "status": "registered_and_verified",
+  "verified_at": "2026-12-09T17:58:56.967881+00:00",
+  "scope": "Register source 8520 only; do not activate the Tigo campaign",
+  "project": "kn-co-cust-svc-movistar-prod",
+  "region": "us-east1",
+  "database": "movistar",
+  "table": "tsources",
+  "registration": {
+    "affected_tsources": [
+      8520
+    ],
+    "created": true,
+    "operation": "register_tsource",
+    "source": {
+      "batch_id": "TIGO_SMS",
+      "batch_suffix": "",
+      "campaign": "tigo-sms",
+      "id": 1,
+      "phone": "",
+      "priority": 500,
+      "provider": "tigo",
+      "tsource": 8520
+    }
+  },
+  "verification": {
+    "catalog_matches_database": true,
+    "default_phone": "3172534404",
+    "operation": "verify_tsource",
+    "read_only": true,
+    "resolved_batch": "TIGO_SMS",
+    "resolved_provider": "tigo",
+    "resolved_source": "8520",
+    "source": {
+      "batch_id": "TIGO_SMS",
+      "batch_suffix": "",
+      "campaign": "tigo-sms",
+      "id": 1,
+      "phone": "",
+      "priority": 500,
+      "provider": "tigo",
+      "tsource": 8520
+    },
+    "tracking_driver": "config"
+  },
+  "public_checks": {
+    "/?tsource=8520": {
+      "status": 200,
+      "tsources": [
+        "8520"
+      ]
+    },
+    "/?tsource=0": {
+      "status": 200,
+      "tsources": [
+        "0"
+      ]
+    },
+    "/health": {
+      "status": 200,
+      "tsources": []
+    },
+    "/tigo?tsource=8520": {
+      "status": 404,
+      "campaign_not_activated": true
+    }
+  },
+  "deployment": {
+    "service": "movistar-landing",
+    "revision": "movistar-landing-source8520-20261209",
+    "image": "us-central1-docker.pkg.dev/kn-co-cust-svc-movistar-prod/movistar-landing/app@sha256:d07a5be06a75e45d64425593c8aa2b1f07248ad74b9d5c5e14ac0051493db346",
+    "previous_revision": "movistar-landing-promo-20261209",
+    "previous_image": "us-central1-docker.pkg.dev/kn-co-cust-svc-movistar-prod/movistar-landing/app@sha256:70ba59543f9c1f8597e2dfaacb6c6920f2f68d0e98f9366e52f72831eb887801",
+    "traffic_percent": 100,
+    "cloud_build_id": "311431f7-b1e8-4444-a948-7daebe1b8360",
+    "changed_runtime_files": [
+      "config/tracking.php"
+    ],
+    "tracking_sha256": "52ee6206d9e1992a83a0dfcaa6e74ff65ac6b35baac30f5c753cd2c2424ac4b9"
+  },
+  "database_execution": {
+    "read": "movistar-tsource-8520-ccbdq",
+    "register": "movistar-tsource-8520-2tsbq",
+    "verify": "movistar-tsource-8520-w8mct",
+    "temporary_job_removed": true,
+    "other_sources_modified": false,
+    "existing_leads_modified": false,
+    "real_leads_sent": 0
+  },
+  "tests": {
+    "files": [
+      "tests/Feature/TigoCampaignTest.php",
+      "tests/Feature/InternetMovilPageTest.php"
+    ],
+    "passed": 11,
+    "assertions": 218,
+    "database": "sqlite :memory:; provider mocked"
+  },
+  "tigo_campaign": {
+    "activated": false,
+    "gocontact_database_added": false,
+    "privacy_url_added": false,
+    "production_route_status": 404
+  }
+}

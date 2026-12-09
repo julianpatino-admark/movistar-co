@@ -1,0 +1,119 @@
+// December campaign artwork. Its canvas keeps each supplied asset's dimensions.
+.campaign-banner {
+    --campaign-scale: .5;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 663 / 878;
+    overflow: hidden;
+    background: var(--movil-blue);
+    color: #fff;
+    text-align: center;
+    font-weight: 700;
+
+    &__stage { position: absolute; top: 50%; left: 50%; width: 663px; height: 878px; transform: translate(-50%, -50%) scale(var(--campaign-scale)); }
+    p, h2 { margin: 0; }
+    picture, img { display: block; }
+    img { width: auto; height: auto; max-width: none; }
+    &__photo {
+        position: absolute; inset: 0 auto auto 0; width: 663px; height: 513px; overflow: hidden;
+        img { position: absolute; inset: 0; width: 100%; height: 100%; }
+    }
+    &__curve { position: absolute; top: 369px; left: 0; width: 663px; height: 408.798px; display: flex; align-items: center; justify-content: center; pointer-events: none; img { transform: rotate(90deg); } }
+    &__offer { position: absolute; left: 135px; top: 426px; width: 392.131px; }
+    &__heading { display: flex; align-items: center; justify-content: space-between; height: 51.813px; margin-bottom: 9.98px; h2 { order: -1; color: var(--movil-yellow); font-size: 51.847px; font-weight: 700; line-height: 51.813px; letter-spacing: -1.037px; white-space: nowrap; } }
+    &__fiber { display: flex; flex-direction: column; height: 108.88px; padding-top: 5.8px; border-radius: 17.558px; background: #00f52d; color: var(--movil-blue) !important;
+        strong { font-size: 46.822px; font-weight: 700; line-height: 51.504px; letter-spacing: -3.5116px; white-space: nowrap; }
+        em { font-size: 35.116px; font-weight: 700; line-height: 40.969px; letter-spacing: -2.0739px; white-space: nowrap; }
+    }
+    &__benefits { display: flex; align-items: center; justify-content: space-between; gap: 18px; height: 54px; margin: 25.2px 10px 0; }
+    &__unlimited { flex-shrink: 0; font-size: 20.739px; font-weight: 700; line-height: 23.85px; letter-spacing: -.6424px; span, strong { display: block; font-weight: inherit; } }
+    &__divider { flex-shrink: 0; display: flex !important; align-items: center; justify-content: center; width: 1.285px; height: 46.91px; img { flex-shrink: 0; transform: rotate(90deg); } }
+    &__streaming { flex-shrink: 0; picture { display: flex; justify-content: center; } p { font-size: 20.739px; font-weight: 600; line-height: 27.622px; letter-spacing: -.6424px; white-space: nowrap; } }
+    &__tv { font-size: 20.739px; font-weight: 700; line-height: 21.84px; letter-spacing: -.6424px; strong, span { display: block; } strong { font-size: 25.695px; line-height: 21.84px; font-weight: inherit; } }
+    .campaign-banner__price { position: absolute; top: 659.9px; left: 331.5px; display: flex; align-items: center; justify-content: center; gap: 4px; width: auto; height: 152.607px; margin: 0; padding: 0; border: 0; border-radius: 6px; background: transparent; color: var(--movil-yellow); font-size: 74.145px; font-weight: 700; font-style: normal; line-height: 152.607px; letter-spacing: -3.549px; white-space: nowrap; transform: translateX(-50%); cursor: pointer; span { color: inherit; font: inherit; } }
+    &__terms { position: absolute; top: 783.53px; left: 331.38px; display: block; margin: 0; color: #fff; font-size: 11.406px; font-weight: 400; line-height: 27.869px; text-decoration: none; white-space: nowrap; transform: translateX(-50%); }
+
+    &--fiber {
+        .campaign-banner__photo { height: 526px; img { top: -27.76%; left: -15.6%; width: 146.78%; height: 124.02%; } }
+        .campaign-banner__heading { margin-bottom: 11.69px; }
+        .campaign-banner__benefits { justify-content: center; gap: 45px; margin-top: 23px; }
+        .campaign-banner__unlimited { font-size: 24.12px; line-height: 27.831px; }
+        .campaign-banner__divider { height: 41.2034px; }
+        .campaign-banner__terms { top: 785.28px; }
+    }
+
+    &__slogan-main { position: absolute; top: 431.31px; left: 125.999px; width: 270.04px; height: 49.648px; overflow: hidden; img { position: absolute; top: -.96%; left: -30.96%; width: 131.04%; height: 100.47%; } }
+    &__slogan-end { position: absolute; top: 417.9985px; left: 403.303px; width: 132.694px; height: 76.743px; img { width: 100%; height: 100%; object-fit: cover; } }
+    &__data { position: absolute; top: 505.55px; left: 125.999px; display: flex; align-items: center; justify-content: center; width: 409.277px; height: 132.559px; border-radius: 24.855px; background: #00c9f7; color: #fff; font-size: 128.417px; font-weight: 900; line-height: 165.953px; letter-spacing: -3.8594px; }
+    &--pospago {
+        .campaign-banner__photo { transform: scaleX(-1); }
+        .campaign-banner__price { top: 622.36px; left: 151px; display: block; width: 362px; height: 164.103px; color: #fff; font-style: italic; line-height: normal; letter-spacing: normal; transform: none;
+            > .campaign-banner__currency { position: absolute; top: 43.92px; left: 0; font-size: 65.369px; font-weight: 700; line-height: 109.379px; letter-spacing: -2.5437px; }
+            > strong { position: absolute; top: 0; left: 44.4px; font-size: 126.556px; font-weight: 700; line-height: 164.103px; letter-spacing: -4.971px; }
+            > .campaign-banner__fraction { position: absolute; top: 15.75px; left: 192.4px; margin: 0; font-size: 72.566px; font-weight: 700; line-height: 94.094px; letter-spacing: -2.1882px;
+                small { position: absolute; top: 74.56px; left: 0; width: 100%; margin: 0; font-size: 26.297px; font-weight: 700; line-height: 44.001px; letter-spacing: -1.0233px; }
+            }
+        }
+        .campaign-banner__terms { top: 786.92px; font-size: 14.698px; line-height: 28.335px; }
+    }
+
+    @media (min-width: 1200px) {
+        --campaign-scale: 1;
+        aspect-ratio: 1529 / 510;
+        min-height: 440px;
+        &__stage { width: 1529px; height: 510px; }
+        &__photo { width: 615px; height: 510px; img { top: -.82%; left: -5.37%; width: 105.37%; height: 100.93%; } }
+        &__curve { top: 0; left: 478px; width: 314.462px; height: 510.003px; align-items: start; justify-content: start; img { transform: none; } }
+        &__offer { top: 65.23px; left: 561px; width: 334.88px; }
+        &__heading { flex-direction: column; height: 91.29px; margin-bottom: 16.47px; h2 { order: 0; font-size: 55px; line-height: 49.968px; letter-spacing: -1px; } }
+        &__fiber { height: 93px; padding-top: 5px; border-radius: 15px; strong { font-size: 40px; line-height: 44px; letter-spacing: -3px; } em { font-size: 30px; line-height: 35px; letter-spacing: -2px; } }
+        &__benefits { height: 43.75px; margin: 16.5px 10px 0; gap: 16px; }
+        &__unlimited { font-size: 17.674px; line-height: 20px; letter-spacing: -.5523px; }
+        &__divider { height: 39.1046px; }
+        &__streaming p { font-size: 17px; font-weight: 700; line-height: 20px; letter-spacing: -.5523px; }
+        &__tv { font-size: 17px; line-height: 20px; letter-spacing: -.5523px; strong { font-size: 22.092px; line-height: 18.778px; } }
+        .campaign-banner__price { top: 329px; left: 728.44px; height: 126.677px; font-size: 61.547px; line-height: 126.677px; letter-spacing: -2.946px; }
+        &__terms { top: 421px; left: 728.44px; font-size: 12px; line-height: 23.134px; }
+        &--fiber {
+            .campaign-banner__photo { width: 701px; transform: scaleX(-1); img { top: -6.64%; left: 0; width: 121.83%; height: 109.24%; } }
+            .campaign-banner__curve { left: 477px; width: 314px; }
+            .campaign-banner__heading { margin-bottom: 16.47px; > picture { transform: translateY(3.16px); } }
+            .campaign-banner__benefits { gap: 45px; margin-top: 16.5px; }
+            .campaign-banner__unlimited { font-size: 22px; line-height: 25px; }
+            .campaign-banner__divider { height: 39.7356px; }
+            .campaign-banner__streaming p { font-size: 19px; line-height: 27.121px; }
+            .campaign-banner__price { top: 313.75px; left: 734.44px; height: 142.168px; font-size: 69.073px; line-height: 142.168px; letter-spacing: -3.3062px; }
+            .campaign-banner__terms { top: 433px; }
+        }
+        &__slogan-main { top: 98.8725px; left: 562px; width: 220.471px; height: 40.535px; }
+        &__slogan-end { top: 88.002px; left: 788.4px; width: 108.337px; height: 62.656px; }
+        &__data { top: 169.277px; left: 562.06px; width: 334.1px; height: 108.227px; border-radius: 20.292px; font-size: 104.844px; line-height: 135.49px; letter-spacing: -3.1509px; }
+        &--pospago {
+            .campaign-banner__photo { width: 701px; img { top: -9.15%; left: 14.18%; width: 97.52%; height: 152.95%; } }
+            .campaign-banner__curve { left: 477px; width: 314px; }
+            .campaign-banner__price { top: 264.65px; left: 583px; width: 292.4px; height: 133.98px; font-size: inherit; line-height: normal; letter-spacing: normal;
+                > .campaign-banner__currency { top: 35.85px; font-size: 53.369px; line-height: 89.301px; letter-spacing: -2.0768px; }
+                > strong { left: 33.82px; font-size: 103.325px; line-height: 133.98px; letter-spacing: -4.0585px; }
+                > .campaign-banner__fraction { top: 12.85px; left: 163px; font-size: 59.245px; line-height: 76.822px; letter-spacing: -1.7866px;
+                    small { top: 60.88px; font-size: 21.47px; line-height: 35.924px; letter-spacing: -.8355px; }
+                }
+            }
+            .campaign-banner__terms { top: 399px; font-size: 12px; line-height: 23.134px; }
+        }
+    }
+}
+
+.campaign-banner__sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.movil-pospago .movil-hero.movil-hero--campaign {
+    width: calc(100% - 30px); max-width: 443px; height: auto; min-height: 0; background: var(--movil-blue);
+    &::after { display: none; }
+    @media (min-width: 480px) and (max-width: 1199px) { width: calc(100% - 36px); max-width: 443.3px; }
+    @media (min-width: 1200px) {
+        width: calc(100% - 70px); max-width: 1529px;
+        .movil-hero__form { right: 4.2%; bottom: 25px; }
+    }
+}
+.internet-movil-redesign .total-banner {
+    @media (min-width: 900px) and (max-width: 1199px) { width: calc(100% - 36.7px); max-width: 443.3px; }
+    @media (min-width: 1200px) { .movil-hero__form { right: 4.2%; bottom: 56px; } }
+}

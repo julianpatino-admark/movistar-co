@@ -4,6 +4,8 @@ import istanbul from 'vite-plugin-istanbul';
 import path from 'path';
 
 const inputFiles = [
+  'resources/sass/tigo.scss',
+  'resources/js/tigo.js',
   'resources/sass/monitor.scss',
   'resources/js/monitor.js',
   'resources/sass/legal.scss',

@@ -25,3 +25,7 @@ if (offers) {
         },
     }).mount();
 }
+
+import { initCampaignBanners } from './modules/campaign-banner';
+
+initCampaignBanners();

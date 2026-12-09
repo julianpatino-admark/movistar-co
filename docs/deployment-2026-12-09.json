@@ -1,0 +1,121 @@
+{
+  "base_commit": "26470ff03eb1d453f132e89038aee5542432e2b7",
+  "created_at": "2026-12-09T17:27:38.381358+00:00",
+  "production_phone_preserved": "3172534404",
+  "changes": {
+    "resources/js/internet-movil.js": "aab3ccbd1435e604352631294b77b6275ac0f29285b02d2bf9b1c03d2ca58614",
+    "resources/js/movil.js": "e6d8e22b3cc421030d4efc74288f5950e9f0c2597badd5de9178c0c9fdff46e2",
+    "resources/sass/internet-movil.scss": "04b7ffab22b83083d66b72db63b10d82076a6ff94379bc6e2005abcd2377ba76",
+    "resources/sass/movil.scss": "089ae620a9f341462dc8a9cc8a081aa3245df8f46c572161a3acce469b4c080c",
+    "resources/views/partials/id_version/internet-movil/redesign/hero.blade.php": "ed72a716a884a6a990c915ae6fc446a23441ab2af37f779a62e6359b6dd2c316",
+    "resources/views/partials/id_version/internet-movil/redesign/offers.blade.php": "22812d2b5424dd46dae6803577f0517d346f3cebbd63218a477c4365bb4c5698",
+    "resources/views/partials/id_version/movil/redesign/hero.blade.php": "44c70d05d73847d6c3e67d05b4b888307a7e22e7c2140ab668fa18a503f55b99",
+    "resources/js/modules/campaign-banner.js": "7a80bc152a1d05ea848208f9a42287fe438899dfa6696e9ccc6ae095f41df634",
+    "resources/sass/vendor/layouts/_campaign-banner.scss": "b6a83344278f1af67dd56b828c634da9888b9dde74a92d4825ef43320853c3ea",
+    "resources/views/partials/layouts/redesign/campaign-banner.blade.php": "b2f379354cd28f3b9f83de82e6282f29d72801958ff1dcbdc390910249febe3a",
+    "config/tracking.php": "32d7b0a5cd4b5b50a81a775b5d03682266434b58a916c58074ba032e299d936e",
+    "resources/img/campaigns/december-2026/tv-mobile-curve.svg": "24f0469d9a484ea4d4d277fbc4bac686bf35411e0922506a524c9ba0649737e4",
+    "resources/img/campaigns/december-2026/fiber-desktop-curve.svg": "1c15ba029de1c1124d048605a4a12c7e5f4a23f489c1ac8a63bbfe371469fa1d",
+    "resources/img/campaigns/december-2026/tv-desktop-dollar.svg": "4a089940b3b432c9a05bd4d862c7ae8b34533f124a819e9706f89d6aa360905f",
+    "resources/img/campaigns/december-2026/fiber-mobile-paramount.svg": "d602a598a7ee86f9db7f8c34b9175e49a9a8c558274612c037268cabbc50d4f3",
+    "resources/img/campaigns/december-2026/pospago-mobile-photo.webp": "2cf40f7b1b2c5e28c6258e59663b8b46a075eb3f445dab57403ba34765b9d3ce",
+    "resources/img/campaigns/december-2026/tv-desktop-photo.webp": "17f917e7d65821d8f9d28891b9ef8d300823a4277b08b097ba2f897e67150a46",
+    "resources/img/campaigns/december-2026/fiber-desktop-divider.svg": "24137aee411c769c1ceebc85652de551e019b206c430ecb8f693dcd2f095c231",
+    "resources/img/campaigns/december-2026/pospago-desktop-slogan-end.png": "269c26d87c56b2fd060d668c81e3753a2cb6b8f407167adaa6dd9cabca926bff",
+    "resources/img/campaigns/december-2026/pospago-desktop-photo.webp": "35fdef901dd28dadf30bad6c8943808d2fa59e0209ba4e273f20048113f1a8b3",
+    "resources/img/campaigns/december-2026/tv-desktop-divider.svg": "c37e4fd66278c9b932394758b58e4b2fd7d30d05564a4c5c1e8175610d411046",
+    "resources/img/campaigns/december-2026/fiber-desktop-apps.svg": "8b484a6373d89f051e5b98d57a968d88350b248682f3c7a1aa871a11d5c02b8f",
+    "resources/img/campaigns/december-2026/fiber-desktop-photo.webp": "14f7161d96abdaa32167c70e44375a04ed8d269127213aa4bf29927ccdd2d77f",
+    "resources/img/campaigns/december-2026/fiber-mobile-apps.svg": "34b596877448934725953110c6e91b2f7ce5115c388b07e4bd6f413e2a884c49",
+    "resources/img/campaigns/december-2026/tv-mobile-photo.webp": "fcc36efb49eb269bd28ca231888229ffa68e3f6f253dd38004cd4b2a5daf9c70",
+    "resources/img/campaigns/december-2026/pospago-desktop-curve.svg": "1c15ba029de1c1124d048605a4a12c7e5f4a23f489c1ac8a63bbfe371469fa1d",
+    "resources/img/campaigns/december-2026/tv-desktop-paramount.svg": "822cc9e089487289b45c939dd69ae3c382e63cb4e3875b82d52ef9bb34ad2957",
+    "resources/img/campaigns/december-2026/fiber-desktop-dollar.svg": "3015e2f3da8867c436f17817d470d296e8b4671c66fd8961c483e20817889f21",
+    "resources/img/campaigns/december-2026/tv-desktop-curve.svg": "adb1ab79dfb2ba333d6bdbc1d1208819bb6ffc2107503ffede258ed56aace07c",
+    "resources/img/campaigns/december-2026/fiber-mobile-photo.webp": "978b488972f47a6ed38625527b824ca3acddaabdeeec1dce1806eda9c05145dc",
+    "resources/img/campaigns/december-2026/pospago-mobile-slogan-end.png": "269c26d87c56b2fd060d668c81e3753a2cb6b8f407167adaa6dd9cabca926bff",
+    "resources/img/campaigns/december-2026/fiber-desktop-paramount.svg": "84b77547aef4be6c4ce3f0f5bac9dcb728e98c64023074780a3c77f4e70f4da8",
+    "resources/img/campaigns/december-2026/tv-mobile-divider.svg": "d20121af1b6baba83afff08874a4ab57bb2b422fbb6de0d81f9ecf52a2c91e7f",
+    "resources/img/campaigns/december-2026/fiber-mobile-dollar.svg": "29167ce22b004e86b80e010e66b3f119fbce2b3f1248cabbceee383450334c14",
+    "resources/img/campaigns/december-2026/tv-mobile-dollar.svg": "48eafe38749f272ca938cc0c724b09a85ef767717025eb4a0f377db23bf1f5ca",
+    "resources/img/campaigns/december-2026/tv-desktop-apps.svg": "a7a3aca514ea5856b290dac6da9a74a70b74f9510b2a11aa2e59a259015c268c",
+    "resources/img/campaigns/december-2026/fiber-mobile-curve.svg": "24f0469d9a484ea4d4d277fbc4bac686bf35411e0922506a524c9ba0649737e4",
+    "resources/img/campaigns/december-2026/pospago-mobile-slogan-main.png": "69f82b45bb4f0e5879b7f85982899da41b42f7d05b25101d61f2e27ae578c9fe",
+    "resources/img/campaigns/december-2026/pospago-desktop-slogan-main.png": "69f82b45bb4f0e5879b7f85982899da41b42f7d05b25101d61f2e27ae578c9fe",
+    "resources/img/campaigns/december-2026/tv-mobile-paramount.svg": "470b39e3d19c89f2afc08a35eb214031416232413667a7f32c0e5a77c87066a5",
+    "resources/img/campaigns/december-2026/pospago-mobile-curve.svg": "24f0469d9a484ea4d4d277fbc4bac686bf35411e0922506a524c9ba0649737e4",
+    "resources/img/campaigns/december-2026/tv-mobile-apps.svg": "46121ca5c5153deba75c02a69dabe74cea1731a98291bdbf6069c5124a4cfb4b",
+    "resources/img/campaigns/december-2026/fiber-mobile-divider.svg": "4e52c8b9b96ef27e9784fa1c7165700eb2f082ff16107f8f7f6fd27c6b6c2c5e"
+  },
+  "excluded_work": "Tigo campaign and unrelated working tree changes",
+  "release_dir": "/tmp/movistar-banners-production-20261209",
+  "build": "passed",
+  "build_seconds": 45.51,
+  "assets_verified": 32,
+  "manifest_sha256": "0c51b36ebbb6165bc8c03263b102991ac4fa400d8652109305c96afb536ed992",
+  "deployment": {
+    "project": "kn-co-cust-svc-movistar-prod",
+    "service": "movistar-landing",
+    "region": "us-east1",
+    "status": "deployed_and_verified",
+    "database_changes": false,
+    "verified_at": "2026-12-09T17:46:30.274486+00:00",
+    "previous_revision": "movistar-landing-phone-20261202",
+    "previous_image": "us-central1-docker.pkg.dev/kn-co-cust-svc-movistar-prod/movistar-landing/app@sha256:1c1f267204073bb29684053f84389272963c91c0b8c367a9e9c4b1ba24b21480",
+    "revision": "movistar-landing-promo-20261209",
+    "image": "us-central1-docker.pkg.dev/kn-co-cust-svc-movistar-prod/movistar-landing/app@sha256:70ba59543f9c1f8597e2dfaacb6c6920f2f68d0e98f9366e52f72831eb887801",
+    "traffic_percent": 100,
+    "cloud_build_id": "a44c820c-54ef-4b6e-82c6-b80e0d8ac567",
+    "url": "https://ofertastienda.co",
+    "runtime_configuration_preserved": true
+  },
+  "verification": {
+    "http_200": [
+      "/health",
+      "/internet-movil",
+      "/movil",
+      "/internet-hogar"
+    ],
+    "paramount_months": 3,
+    "discount_months_preserved": 12,
+    "phone": "3172534404",
+    "responsive_cases_passed": 15,
+    "viewport_widths": [
+      360,
+      768,
+      1200,
+      1440,
+      1600
+    ],
+    "live_resize": true,
+    "root_alias": true,
+    "home_visual_comparison": {
+      "widths": [
+        360,
+        768,
+        1600
+      ],
+      "matches_previous_release": true,
+      "comparison": "Playwright PNG comparator with default threshold"
+    },
+    "real_leads_sent": 0,
+    "browser_errors_in_completed_checks": [],
+    "transient_response": {
+      "status": 403,
+      "path": "/movil",
+      "during": "Final navigation of the initial browser sweep",
+      "resolved": "Immediate HTTP check returned 200; remaining case and resize checks passed in a fresh browser session."
+    }
+  },
+  "build_attempts": [
+    {
+      "id": "d182d51d-485c-4f76-b27c-83e5a3346bc0",
+      "status": "FAILURE",
+      "reason": "Unanchored vendor exclusion omitted shared Sass and Blade directories; corrected before retry."
+    },
+    {
+      "id": "a44c820c-54ef-4b6e-82c6-b80e0d8ac567",
+      "status": "SUCCESS"
+    }
+  ]
+}

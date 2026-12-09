@@ -1,0 +1,91 @@
+@font-face {
+  font-family: 'DM Sans';
+  src: url('../fonts/dm-sans/variable.ttf') format('truetype');
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+$navy: #001eb4;
+$ink: #00377b;
+$cyan: #12afe5;
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem; }
+body { margin: 0; }
+.tigo-page { font-family: 'DM Sans', Arial, sans-serif; color: $ink; font-size: 1rem; background: #fff; -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; }
+a { color: inherit; text-underline-offset: .2em; }
+a, button, input { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid #0985b8; outline-offset: 4px; }
+.tigo-container { width: min(1184px, calc(100% - 96px)); margin-inline: auto; }
+.skip-link { position: absolute; top: -6rem; left: 1rem; padding: 1rem; background: white; z-index: 10; &:focus { top: 1rem; } }
+.tigo-header { background: white; color: $ink; border-bottom: 1px solid #e9edf3; }
+.header-inner { min-height: 96px; display: flex; align-items: center; gap: 44px; }
+.tigo-wordmark { display: inline-flex; align-items: center; flex: none; text-decoration: none; img { display: block; width: 74px; height: auto; } }
+.header-caption { font-size: .875rem; color: #52627b; }
+.header-contact { margin-left: auto; font-size: .875rem; font-weight: 600; color: $navy; border: 1px solid $cyan; border-radius: 30px; padding: 12px 24px; text-decoration: none; transition: background .15s; &:hover { background: #edf9ff; } }
+.tigo-hero { background: $navy; color: white; overflow: hidden; position: relative; }
+.hero-orbit { position: absolute; border: 1px solid #559bf025; border-radius: 50%; width: 1000px; height: 1000px; top: -480px; left: -670px; pointer-events: none; &::before, &::after { content: ''; position: absolute; border: 1px solid #559bf025; border-radius: 50%; inset: -90px; } &::after { inset: -180px; } }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 80px; padding-block: 70px 78px; position: relative; align-items: start; }
+.hero-copy { padding-block: 22px 0; }
+.eyebrow { display: flex; align-items: center; gap: 12px; font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: #c6e8fb; }
+.eyebrow-line { width: 30px; height: 2px; background: $cyan; flex: none; }
+.hero-copy h1 { font-size: clamp(3.5rem, 6.1vw, 5.5rem); letter-spacing: -.045em; font-weight: 700; line-height: 1.04; margin: 32px 0 28px; span { color: #5cdbf7; } }
+.hero-description { font-size: 1.125rem; line-height: 1.7; max-width: 390px; color: #dae5f6; margin: 0; }
+.hero-note { display: flex; align-items: center; gap: 16px; margin-top: 38px; svg { width: 40px; height: 40px; padding: 8px; box-sizing: content-box; border: 1px solid #ffffff35; border-radius: 50%; color: $cyan; } strong, span { display: block; font-size: .875rem; line-height: 1.7; } strong { font-weight: 600; } span { color: #c0d1eb; } }
+.hero-signature { margin-top: 60px; display: flex; align-items: center; gap: 30px; font-size: .75rem; letter-spacing: .07em; color: #adc8e8; span { font-size: 2.75rem; color: $cyan; font-weight: 300; line-height: 1; } }
+.hero-mobile-cta { display: none; }
+.tigo-form-card { background: #fff; border: 1px solid #e7eaf0; border-radius: 16px; color: $ink; padding: 34px 34px 28px; box-shadow: 0 20px 60px #00154230; scroll-margin-top: 24px; h2 { font-size: 2.375rem; letter-spacing: -.035em; margin: 6px 0 10px; font-weight: 700; } }
+.form-eyebrow { color: #52627b; font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 600; }
+.form-description { font-size: .9375rem; line-height: 1.5; color: #5a667b; margin: 0 0 24px; }
+.preview-notice { font-size: .875rem; padding: 12px 14px; background: #edf5ff; color: #284779; border-radius: 8px; line-height: 1.5; margin: 0 0 24px; }
+.form-field { margin-bottom: 20px; label { display: block; font-size: .875rem; font-weight: 600; margin-bottom: 8px; } input { width: 100%; min-height: 52px; padding: 14px; color: $navy; background: white; border: 1px solid #ccd3df; border-radius: 8px; font-size: 1rem; &::placeholder { color: #7b8494; opacity: 1; } &[aria-invalid='true'] { border-color: #b32636; } } }
+.phone-input { display: flex; align-items: center; position: relative; input { padding-left: 65px; } }
+.phone-prefix { position: absolute; left: 14px; color: #52627b; padding-right: 12px; border-right: 1px solid #d5dce5; font-size: .9375rem; pointer-events: none; }
+.field-hint { color: #667286; font-size: .75rem; display: block; margin-top: 7px; }
+.field-error { display: block; color: #b32636; font-size: .875rem; line-height: 1.45; &:not(:empty) { margin-top: 6px; } }
+.consent-field { label { display: flex; align-items: flex-start; gap: 10px; color: #526079; font-size: .875rem; line-height: 1.5; cursor: pointer; } input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: $navy; } a { color: $navy; font-weight: 500; } }
+.submission-status { color: #a32535; font-size: .875rem; line-height: 1.5; margin: 0; &:not(:empty) { margin-block: 16px; } }
+.tigo-button { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; border: 1px solid transparent; border-radius: 30px; color: white; background: $navy; font-weight: 600; text-decoration: none; padding: 14px 24px; cursor: pointer; font-size: .9375rem; transition: background .15s; &:hover { background: #00158a; } &:disabled { background: #e4e9f1; color: #5e6c84; cursor: not-allowed; } }
+form .tigo-button { width: 100%; margin-top: 22px; }
+.form-footnote { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: .75rem; color: #69778c; margin-top: 15px; svg { width: 14px; height: 14px; } }
+.tigo-how { padding-block: 66px 76px; background: #f6f8fc; }
+.how-grid { display: grid; grid-template-columns: 1fr 1.7fr; gap: 70px; align-items: center; }
+.section-eyebrow { text-transform: uppercase; letter-spacing: .13em; font-size: .75rem; color: #526784; font-weight: 600; }
+.how-heading h2 { font-size: 1.875rem; line-height: 1.2; letter-spacing: -.025em; font-weight: 700; margin: 15px 0 0; }
+.how-steps { list-style: none; display: flex; gap: 30px; padding: 0; margin: 0; li { flex: 1; } h3 { font-size: .9375rem; line-height: 1.35; font-weight: 600; margin: 14px 0 8px; } p { font-size: .875rem; color: #5a667b; line-height: 1.6; margin: 0; } }
+.step-number { font-size: .875rem; color: #3a6589; display: block; padding-bottom: 12px; border-bottom: 1px solid #cbd8e8; }
+.tigo-footer { border-top: 1px solid #e5eaf2; }
+.footer-inner { display: flex; align-items: center; gap: 36px; min-height: 110px; .tigo-wordmark img { width: 60px; } > span { font-size: .875rem; color: #667286; } > a:last-child:not(.tigo-wordmark) { margin-left: auto; font-size: .875rem; color: #52627b; } }
+.tigo-thanks { text-align: center; background: $navy; color: white; padding: 85px 0 100px; .eyebrow { justify-content: center; } h1 { font-size: clamp(3rem, 7vw, 5rem); line-height: 1.05; letter-spacing: -.06em; margin-block: 24px; font-weight: 600; span { color: $cyan; } } p { color: #dae5f6; font-size: 1.125rem; line-height: 1.7; } .tigo-button { background: white; color: $navy; margin-top: 20px; } }
+.thanks-check { display: flex; width: 64px; height: 64px; margin: 0 auto 32px; align-items: center; justify-content: center; background: #65d9ee20; color: $cyan; border-radius: 50%; svg { width: 32px; height: 32px; } }
+
+@media (max-width: 1100px) {
+  .hero-grid { gap: 40px; grid-template-columns: minmax(0, 1fr) 390px; }
+  .tigo-container { width: calc(100% - 64px); }
+  .header-caption { display: none; }
+  .how-grid { gap: 40px; grid-template-columns: 1fr 2fr; }
+  .how-steps { gap: 20px; }
+}
+@media (max-width: 760px) {
+  .tigo-container { width: calc(100% - 40px); }
+  .header-inner { min-height: 76px; }
+  .tigo-wordmark img { width: 65px; }
+  .header-contact { font-size: .875rem; padding: 10px 20px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 40px; padding-block: 36px 44px; }
+  .hero-copy { padding: 0; }
+  .eyebrow { font-size: .6875rem; letter-spacing: .1em; }
+  .hero-copy h1 { font-size: clamp(3.5rem, 12vw, 5rem); margin: 24px 0 22px; }
+  .hero-description { font-size: 1rem; max-width: 100%; }
+  .hero-note { margin-top: 24px; svg { width: 24px; height: 24px; } }
+  .hero-signature { display: none; }
+  .tigo-form-card { padding: 28px 24px; max-width: 480px; width: 100%; justify-self: center; border-radius: 16px; }
+  .tigo-how { padding-block: 40px 48px; }
+  .how-grid { grid-template-columns: 1fr; gap: 30px; }
+  .how-heading h2 { font-size: 1.75rem; br { display: none; } }
+  .how-steps { flex-direction: column; gap: 24px; li { display: flex; gap: 18px; } h3 { margin-top: 0; } }
+  .step-number { flex: none; padding: 0; border: 1px solid #d3ddec; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; }
+  .footer-inner { flex-wrap: wrap; gap: 18px; padding-block: 28px; > span { font-size: .75rem; } > a:last-child:not(.tigo-wordmark) { margin-left: 0; width: 100%; } }
+  .tigo-thanks { padding-block: 55px 70px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .tigo-button { transition: none; } }

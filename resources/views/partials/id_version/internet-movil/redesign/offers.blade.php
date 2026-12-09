@@ -25,7 +25,7 @@
             legalText: 'Tarifa de referencia estratos 1 al 6, Servicio prestado por UNE, Colombia Móvil o COLTEL. Aplica para clientes nuevos.',
             customBadgeLabel: '<b>20% DTO x 12 mes.</b> Exclusivo Online',
             services: [$mtIcon('deco', '<b>TV con 1 deco</b>incluido'), $mtIcon('tv', '<b>Movistar TV</b>App 74 canales')],
-            packages: [$mtIcon('paramount-only', 'x 12 meses', 'Paramount+')],
+            packages: [$mtIcon('paramount-only', 'x 3 meses', 'Paramount+')],
         ),
         new OfferData(
             speed: 'Fibra 900 MEGAS', speedUnit: '', speedSubtitle: '+ Pospago ilimitado',
@@ -33,7 +33,7 @@
             legalText: 'Tarifa de referencia estratos 1 al 6, Servicio prestado por UNE, Colombia Móvil o COLTEL. Aplica para clientes nuevos.',
             customBadgeLabel: '<b>20% DTO x 12 mes.</b> Exclusivo Online',
             services: [$mtIcon('speed', '<b>Velocidad simétrica</b>'), $mtIcon('share', '<b>15 GIGAS</b>de tu plan para compartir')],
-            packages: [$mtIcon('paramount-only', 'x 12 meses.', 'Paramount+')],
+            packages: [$mtIcon('paramount-only', 'x 3 meses.', 'Paramount+')],
         ),
     ]);
 @endphp

@@ -26,6 +26,12 @@ class RouteServiceProvider extends ServiceProvider
      */
     public function boot()
     {
+        // Reject hidden campaign URLs before CSRF, validation and submission throttling.
+        $this->app->make(\Illuminate\Contracts\Http\Kernel::class)->addToMiddlewarePriorityBefore(
+            \Illuminate\View\Middleware\ShareErrorsFromSession::class,
+            \App\Http\Middleware\RequireTigoSource::class
+        );
+
         $this->configureRateLimiting();
 
         $this->routes(function () {
@@ -64,6 +70,8 @@ class RouteServiceProvider extends ServiceProvider
      */
     protected function configureRateLimiting()
     {
+        RateLimiter::for('tigo-leads', fn (Request $request) => Limit::perMinute(5)->by('tigo:'.$request->ip()));
+
         RateLimiter::for('api', function (Request $request) {
             return Limit::perMinute(60)->by($request->user()?->id ?: $request->ip());
         });

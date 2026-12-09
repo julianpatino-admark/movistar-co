@@ -31,6 +31,53 @@ Para comprobar el sitemap con la configuración de PHP que permite etiquetas cor
 
 ## Reparto de leads entre bases de GoContact
 
+### Campaña SMS Tigo
+
+La landing `/tigo?tsource=8520` tiene layout, estilos, JavaScript y formulario propios. Pide
+nombre y celular colombiano, normaliza el prefijo +57 y exige consentimiento.
+No carga la navegación, los contactos ni el contenedor GTM de Movistar. Está
+excluida de indexación y del sitemap. `/tigo/gracias` requiere un envío exitoso
+en la sesión del visitante.
+
+Todas las rutas de Tigo exigen `tsource=8520` en la query de cada petición.
+Sin ese valor responden 404, incluso después de una visita válida o si se
+envía el valor únicamente en el cuerpo del formulario. Los enlaces, el envío
+y las redirecciones conservan el parámetro; los registros guardan `tsource=8520`.
+
+Por defecto solo funciona como vista previa y no almacena ni envía datos.
+Para activarla, configura en el entorno:
+
+```dotenv
+TIGO_CAMPAIGN_ENABLED=true
+GOCONTACT_TIGO_DATABASE_ID=<ID exclusivo de Tigo>
+TIGO_PRIVACY_URL=https://<URL de la política correspondiente a la campaña>
+TIGO_PRIVACY_VERSION=1.0
+```
+
+La base debe ser distinta de las dos del reparto existente. Se reutilizan las
+credenciales GoContact configuradas; antes de lanzar, confirmar su acceso a la
+nueva base y el esquema `contact`, `first_phone` y `direct_to_hopper`. Regenerar
+`config:cache` en despliegues que la utilicen y ejecutar `npm run build`.
+
+El destino se persiste junto al formulario antes del envío, sin avanzar el
+contador del reparto. Los intentos aparecen en el monitor existente. Los
+parámetros UTM se conservan en la sesión y en `forms.form_data`, junto con la
+versión, URL y fecha del consentimiento. Los metadatos internos y el destino
+no se aceptan desde el navegador ni se envían como campos al proveedor.
+
+Ante un error se informa al visitante y se conserva el registro. Reenviar con
+el mismo nombre y celular desde esa sesión reutiliza el formulario y su base,
+incluso si cambia la configuración. Un envío ya confirmado no se repite desde
+la misma sesión. Esta campaña no entra en la cola automática de Movistar; los
+fallidos requieren reintento del visitante y seguimiento en el monitor. Una
+respuesta perdida puede causar duplicados en el proveedor al reintentar;
+no se presupone una API de idempotencia de GoContact.
+
+Para añadir campos, extender `TigoLeadRequest`, la vista y el mapeo explícito
+de `TigoLeadService`; acordar antes los nombres de los campos en la nueva base.
+
+### Campañas existentes
+
 El destino principal es `GOCONTACT_DATABASE_ID=44` y el alternativo es
 `GOCONTACT_ALTERNATE_DATABASE_ID=56`. `GOCONTACT_ALTERNATE_PERCENTAGE` admite
 enteros de 0 a 100; por defecto es 40 (60 % para 44 y 40 % para 56). Cada bloque

@@ -1,7 +1,7 @@
 <?php
 
 $defaultSource = [
-    'phone' => '6010011217',
+    'phone' => '3172534404',
     'provider' => 'telemark-interno',
     'batch_id' => 'MOVISTARCO_KDMA_C2CLN_Q12',
     'batch_suffix' => '',
@@ -152,6 +152,15 @@ return array(
 
     'source_phones'   =>  [
         0 => $defaultSource,
+        '8520' => [
+            // SMS campaign: contact is collected through its dedicated form.
+            'phone' => '',
+            'provider' => 'tigo',
+            'campaign' => 'tigo-sms',
+            'batch_id' => 'TIGO_SMS',
+            'batch_suffix' => '',
+            'priority' => 500,
+        ],
         '1' =>  [
             'phone' => '900000001',
             'provider' => 'admark',

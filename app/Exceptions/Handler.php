@@ -67,6 +67,7 @@ class Handler extends ExceptionHandler
 
             $sources = app(config('tracking.driver') === 'database' ? TsourceRepository::class : TsourceService::class);
             $source = $request->query('tsource');
+            $source = is_string($source) ? $source : null;
             $phone = $sources->getPhone($source);
 
             return response()->view('tracking::errors.404', [
@@ -76,7 +77,7 @@ class Handler extends ExceptionHandler
                 'phone' => $phone,
                 'phone_formatted' => formatPhone($phone, app(ConfigService::class)->getViewPhoneFormat()),
                 'provider' => $sources->getProviderName($source),
-            ], 404);
+            ], 404, $e->getHeaders());
         });
 
         $this->reportable(function (Throwable $e) {
